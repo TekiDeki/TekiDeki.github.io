@@ -1,8 +1,8 @@
 # TekiDeki.github.io
 
-Pagina de prezentare TekiDeki pentru **https://tekideki.github.io/**.
+TekiDeki landing page for **https://tekideki.github.io/**.
 
-- `index.html` este o pagină statică, responsive, fără build și fără dependențe externe.
-- Prezintă toolbox-ul **https://freehtml.dev/**, aplicația recentă Hash-Desk și proiectele deschise de pe GitHub.
-- Tema dark/light se alege din pagină și se păstrează local; conținutul rămâne disponibil și fără JavaScript.
-- `robots.txt` și `sitemap.xml` păstrează indexarea și sitemap-urile uneltelor găzduite pe acest domeniu.
+- `index.html` is a static, responsive page, no build and no external dependencies.
+- Presents the toolbox **https://freehtml.dev/**, the recent Hash-Desk app, and open source projects on GitHub.
+- Dark/light theme is chosen on the page and stored locally; content remains available without JavaScript.
+- `robots.txt` and `sitemap.xml` maintain indexing and sitemaps for tools hosted on this domain.
