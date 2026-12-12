@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
+    <loc>https://tekideki.github.io/Base64-Encoder/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://tekideki.github.io/AI-Prompt-Builder/sitemap.xml</loc>
   </sitemap>
   <sitemap>
@@ -35,6 +38,9 @@
   </sitemap>
   <sitemap>
     <loc>https://tekideki.github.io/Image-Compressor/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/JSON-Formatter/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://tekideki.github.io/Internet-Stability-Test/sitemap.xml</loc>
