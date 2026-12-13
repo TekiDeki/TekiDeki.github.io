@@ -34,7 +34,16 @@
     <loc>https://tekideki.github.io/Color-Contrast-Checker/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://tekideki.github.io/Password-Strength/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://tekideki.github.io/Regex-Tester/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/Text-Diff/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/UUID-Generator/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://tekideki.github.io/Cycle-Calendar/sitemap.xml</loc>
