@@ -141,4 +141,16 @@
   <sitemap>
     <loc>https://tekideki.github.io/Which-is-cheaper/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/CSS-Formatter-And-Minifier/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/IP-Subnet-Calculator/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/Markdown-To-HTML/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/Random-Number-Generator/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
