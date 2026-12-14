@@ -240,4 +240,7 @@
   <sitemap>
     <loc>https://tekideki.github.io/countdown-timer/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/percentage-calculator/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
