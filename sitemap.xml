@@ -246,4 +246,7 @@
   <sitemap>
     <loc>https://tekideki.github.io/html-to-text/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/otp-generator/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
