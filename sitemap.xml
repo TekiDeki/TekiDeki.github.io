@@ -237,4 +237,7 @@
   <sitemap>
     <loc>https://tekideki.github.io/email-validator/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/countdown-timer/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
