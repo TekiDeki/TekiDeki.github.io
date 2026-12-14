@@ -192,4 +192,34 @@
   <sitemap>
     <loc>https://tekideki.github.io/XML-To-JSON/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/age-calculator/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/image-format-converter/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/base-converter/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/url-shortener/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/favicon-generator/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/htaccess-generator/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/credit-card-validator/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/sql-formatter/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/roman-numeral-converter/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/dummy-data-generator/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
