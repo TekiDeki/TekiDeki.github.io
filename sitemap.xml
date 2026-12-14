@@ -249,4 +249,7 @@
   <sitemap>
     <loc>https://tekideki.github.io/otp-generator/sitemap.xml</loc>
   </sitemap>
+  <sitemap>
+    <loc>https://tekideki.github.io/strong-password-generator/sitemap.xml</loc>
+  </sitemap>
 </sitemapindex>
